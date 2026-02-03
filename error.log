@@ -1,0 +1,117 @@
+Checking for existing file D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase.smd
+"TerrainBase.smd": cutting not needed, mesh fits into limit.
+body_string $body "studio" "TerrainBase"
+1 文件在 0.2 秒内导出
+信息: 1 文件在 0.2 秒内导出
+从SmdExporter类获取材质: {('TerrainBase_Bake1_PBR_Diffuse.1011.bmp', bpy.data.materials['bakex']), ('TerrainBase_Bake1_PBR_Diffuse.1002.bmp', bpy.data.materials['bakex']), ('TerrainBase_Bake1_PBR_Diffuse.1001.bmp', bpy.data.materials['bakex'])}
+smdcut_result $body "studio" "TerrainBase"
+=== GoldSrcMdlExporter.export_mdl called ===
+开始处理材质集合: {('TerrainBase_Bake1_PBR_Diffuse.1011.bmp', bpy.data.materials['bakex']), ('TerrainBase_Bake1_PBR_Diffuse.1002.bmp', bpy.data.materials['bakex']), ('TerrainBase_Bake1_PBR_Diffuse.1001.bmp', bpy.data.materials['bakex'])}
+- 处理所有材质的纹理...
+  - 处理UDIM瓦片材质 TerrainBase_Bake1_PBR_Diffuse.1011.bmp
+处理材质 bakex 的纹理...
+发现材质 bakex 使用纹理: TerrainBase_Bake1_PBR_Diffuse
+检测到UDIM纹理: TerrainBase_Bake1_PBR_Diffuse
+处理UDIM纹理: TerrainBase_Bake1_PBR_Diffuse
+未找到需要的UDIM瓦片
+UDIM纹理处理失败，回退到常规处理
+纹理路径不存在: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\Terrain\Blender\textures\TerrainBase_Bake1_PBR_Diffuse.<UDIM>.png
+创建简单纯色纹理...
+创建并保存简单纹理到: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1011.png
+  - 已生成UDIM瓦片PNG: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1011.png
+处理文件: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1011.png
+Exception in thread Thread-88 (_readerthread):
+Traceback (most recent call last):
+  File "D:\Program Files\Blender\4.4\python\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "D:\Program Files\Blender\4.4\python\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\Program Files\Blender\4.4\python\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd5 in position 0: invalid continuation byte
+  - 已转换为BMP: TerrainBase_Bake1_PBR_Diffuse.1011.png
+  - 已转换UDIM瓦片为BMP: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1011.png
+  - 处理UDIM瓦片材质 TerrainBase_Bake1_PBR_Diffuse.1002.bmp
+处理材质 bakex 的纹理...
+发现材质 bakex 使用纹理: TerrainBase_Bake1_PBR_Diffuse
+检测到UDIM纹理: TerrainBase_Bake1_PBR_Diffuse
+处理UDIM纹理: TerrainBase_Bake1_PBR_Diffuse
+未找到需要的UDIM瓦片
+UDIM纹理处理失败，回退到常规处理
+纹理路径不存在: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\Terrain\Blender\textures\TerrainBase_Bake1_PBR_Diffuse.<UDIM>.png
+创建简单纯色纹理...
+创建并保存简单纹理到: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1002.png
+  - 已生成UDIM瓦片PNG: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1002.png
+处理文件: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1002.png
+Exception in thread Thread-90 (_readerthread):
+Traceback (most recent call last):
+  File "D:\Program Files\Blender\4.4\python\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "D:\Program Files\Blender\4.4\python\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\Program Files\Blender\4.4\python\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd5 in position 0: invalid continuation byte
+  - 已转换为BMP: TerrainBase_Bake1_PBR_Diffuse.1002.png
+  - 已转换UDIM瓦片为BMP: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1002.png
+  - 处理UDIM瓦片材质 TerrainBase_Bake1_PBR_Diffuse.1001.bmp
+处理材质 bakex 的纹理...
+发现材质 bakex 使用纹理: TerrainBase_Bake1_PBR_Diffuse
+检测到UDIM纹理: TerrainBase_Bake1_PBR_Diffuse
+处理UDIM纹理: TerrainBase_Bake1_PBR_Diffuse
+未找到需要的UDIM瓦片
+UDIM纹理处理失败，回退到常规处理
+纹理路径不存在: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\Terrain\Blender\textures\TerrainBase_Bake1_PBR_Diffuse.<UDIM>.png
+创建简单纯色纹理...
+创建并保存简单纹理到: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1001.png
+  - 已生成UDIM瓦片PNG: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1001.png
+处理文件: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1001.png
+Exception in thread Thread-92 (_readerthread):
+Traceback (most recent call last):
+  File "D:\Program Files\Blender\4.4\python\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "D:\Program Files\Blender\4.4\python\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\Program Files\Blender\4.4\python\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd5 in position 0: invalid continuation byte
+  - 已转换为BMP: TerrainBase_Bake1_PBR_Diffuse.1001.png
+  - 已转换UDIM瓦片为BMP: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase_Bake1_PBR_Diffuse.1001.png
+self.materials_used (after): {('TerrainBase_Bake1_PBR_Diffuse.1011.bmp', bpy.data.materials['bakex']), ('TerrainBase_Bake1_PBR_Diffuse.1002.bmp', bpy.data.materials['bakex']), ('TerrainBase_Bake1_PBR_Diffuse.1001.bmp', bpy.data.materials['bakex'])}
+  - 使用已转换的BMP纹理: TerrainBase_Bake1_PBR_Diffuse.1011.bmp
+  - 使用已转换的BMP纹理: TerrainBase_Bake1_PBR_Diffuse.1002.bmp
+  - 使用已转换的BMP纹理: TerrainBase_Bake1_PBR_Diffuse.1001.bmp
+- studiomdl.exe路径: C:\Users\Trh\AppData\Roaming\Blender Foundation\Blender\4.4\scripts\addons\io_scene_valvesource\dist\studiomdl.exe
+- QC文件路径: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase.qc
+- 切换工作目录到: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export
+- 当前操作系统: Windows
+- 当前工作目录: D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export
+- 在Windows上执行: C:\Users\Trh\AppData\Roaming\Blender Foundation\Blender\4.4\scripts\addons\io_scene_valvesource\dist\studiomdl.exe D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase.qc
+- PowerShell命令: powershell.exe -Command & 'C:\Users\Trh\AppData\Roaming\Blender Foundation\Blender\4.4\scripts\addons\io_scene_valvesource\dist\studiomdl.exe' 'D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase.qc'
+命令输出:
+StudioMDL SC (Dec 21 2020 23:14:21)
+Studio Model Compiler for Sven Co-op
+
+entering D:\CS\Mapper\Source\kz\Lws\Lws_Mythology\models\terrain02\Export\TerrainBase.qc
+grabbing ./TerrainBase.smd
+grabbing ./idle.smd
+BMP TerrainBase_Bake1_PBR_Diffuse.1011.bmp [512 512] (100%)  262912 bytes
+BMP TerrainBase_Bake1_PBR_Diffuse.1002.bmp [512 512] (100%)  262912 bytes
+BMP TerrainBase_Bake1_PBR_Diffuse.1001.bmp [512 512] (100%)  262912 bytes
+---------------------
+writing TerrainBase.mdl:
+bones        388 bytes (1)
+sequences    292 bytes (1 frames) [0:01]
+vertices    7128 bytes (277 vertices, 271 normals)
+mesh        5516 bytes (512 tris, 75 strips)
+models     12832 bytes
+textures  788984 bytes
+total     802496 bytes
+
+- GoldSrc MDL导出成功
